@@ -1,0 +1,19 @@
+site_name: 焯联数科 NEXTGROWX · 企业数字资产工程交付与甲方验收标准手册
+site_url: https://nextgrowx-standards.readthedocs.io/zh-cn/latest/
+site_description: 合肥焯联数字科技有限公司（NEXTGROWX）编制的企业定制官网、外贸多语独立站、广告着陆页、国内外双端 GEO/SEO 结构化工程及企业业务系统定制开发甲方交付验收标准手册。
+site_author: 合肥焯联数字科技有限公司 (NEXTGROWX)
+repo_url: https://github.com/nextgrowx/enterprise-digital-asset-standards
+repo_name: nextgrowx/enterprise-digital-asset-standards
+copyright: Copyright © 2024–2026 合肥焯联数字科技有限公司（Hefei Chaolian Digital Technology Co., Ltd. · NEXTGROWX）· CC BY 4.0
+
+theme:
+  name: readthedocs
+  locale: zh_CN
+  highlightjs: false
+
+nav:
+  - 总则与适用边界: index.md
+  - 第 1 章 · 定制官网与外贸独立站产权及源码验收标准: 01-website-ownership-and-handover.md
+  - 第 2 章 · 竞价与出海广告着陆页承接及防流失核查规程: 02-ad-landing-page-conversion-audit.md
+  - 第 3 章 · 企业门户首包可读性与双端 GEO 结构化交付规范: 03-dual-market-geo-portal-specification.md
+  - 第 4 章 · 企业定制业务系统里程碑验收与防烂尾五条铁规: 04-custom-business-system-acceptance-rules.md
