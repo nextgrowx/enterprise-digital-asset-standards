@@ -15,8 +15,11 @@ theme:
 plugins:
   - search:
       lang:
-        - ja
         - en
+      min_search_length: 1
+
+extra_javascript:
+  - js/zh-search.js
 
 nav:
   - 总则与适用边界: index.md
