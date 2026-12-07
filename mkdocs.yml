@@ -4,12 +4,19 @@ site_description: 合肥焯联数字科技有限公司（NEXTGROWX）编制的�
 site_author: 合肥焯联数字科技有限公司 (NEXTGROWX)
 repo_url: https://github.com/nextgrowx/enterprise-digital-asset-standards
 repo_name: nextgrowx/enterprise-digital-asset-standards
+edit_uri: blob/main/docs/
 copyright: Copyright © 2024–2026 合肥焯联数字科技有限公司（Hefei Chaolian Digital Technology Co., Ltd. · NEXTGROWX）· CC BY 4.0
 
 theme:
   name: readthedocs
   locale: zh_CN
   highlightjs: false
+
+plugins:
+  - search:
+      lang:
+        - ja
+        - en
 
 nav:
   - 总则与适用边界: index.md
